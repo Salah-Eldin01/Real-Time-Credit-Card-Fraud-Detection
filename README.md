@@ -35,3 +35,17 @@
 ├── live_transactions_demo.csv                          # Sample transaction stream for live simulation
 ├── Real_Time_Credit_Card_Fraud_Detection_System.ipynb  # EDA, preprocessing, model training & evaluation
 └── requirements.txt                                    # Project dependencies
+
+
+pip install -r requirements.txt
+
+Run the Streamlit app:
+streamlit run app.py
+
+👨‍💻 Author
+Salah Eldin — AI & Machine Learning Engineer
+
+GitHub: @Salah-Eldin01
+
+
+
